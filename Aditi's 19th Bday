@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Happy Birthday ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #0f0f0f, #1c1c1c);
+      color: white;
+      text-align: center;
+    }
+
+    .section {
+      padding: 80px 20px;
+    }
+
+    h1, h2 {
+      color: #ff4d6d;
+    }
+
+    button {
+      padding: 12px 24px;
+      margin: 10px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      background: #ff4d6d;
+      color: white;
+    }
+
+    button:hover {
+      background: #ff2e55;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="section">
+  <h1>Happy Birthday ❤️</h1>
+  <p>I made something for you…</p>
+  <button onclick="scrollToSection('s2')">Start</button>
+</div>
+
+<div id="s2" class="section">
+  <h2>The Beginning</h2>
+  <p>The first day of college… document verification…</p>
+  <p>You were the first friend I made here.</p>
+  <p>(Even though I forgot your name 😭)</p>
+</div>
+
+<div class="section">
+  <h2>Us</h2>
+  <p>Somewhere between random talks, jokes, and everything…</p>
+  <p>You became my best friend.</p>
+</div>
+
+<div class="section">
+  <h2>The Rough Part</h2>
+  <p>We stopped talking at one point…</p>
+  <p>And yeah, that part sucked.</p>
+  <p>But somehow, we found our way back.</p>
+</div>
+
+<div class="section">
+  <h2>Now</h2>
+  <p>Talking every day… late night calls…</p>
+  <p>Not wanting it to end…</p>
+  <p>Somewhere in all this, I realized I really like you.</p>
+  <p>And when you said you felt the same… that meant everything.</p>
+</div>
+
+<div class="section">
+  <h2>So…</h2>
+  <p>Will you be my girlfriend?</p>
+  <button onclick="showFinal()">Yes ❤️</button>
+  <button onclick="showFinal()">Obviously yes 😌</button>
+</div>
+
+<div id="final" class="section" style="display:none;">
+  <h2>❤️</h2>
+  <p>Happy Birthday to my favorite person.</p>
+  <p>And now… my girlfriend? 🥺</p>
+</div>
+
+<script>
+function scrollToSection(id) {
+  document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+}
+
+function showFinal() {
+  document.getElementById("final").style.display = "block";
+  window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+}
+</script>
+
+</body>
+</html>
